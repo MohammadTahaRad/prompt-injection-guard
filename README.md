@@ -53,3 +53,8 @@ checking for anything that matters.
 - [ ] Hidden-text detection in HTML (white-on-white, tiny fonts, comments)
 - [ ] Base64/encoded payload heuristics
 - [ ] CLI: scan a file or URL from the terminal
+
+
+## Maintenance
+
+This repository is maintained with daily real contributions. Keep the test suite green before committing changes: run `node --test tests/guard.test.js` and fix any failures first.
